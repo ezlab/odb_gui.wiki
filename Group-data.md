@@ -83,13 +83,13 @@ array of [generic links](#generic-link)
 ```
 `type` attribute defines how the link URL, title and text are rendered
 - text - no link url, just the text is rendered
-- generic - {{param}}
-- amigo - http://amigo.geneontology.org/cgi-bin/amigo/term_details?term={{id}}
-- interpro - http://www.ebi.ac.uk/interpro/entry/{{id}}
-- ensembl - http://www.ensembl.org/{{param}}/Gene/Summary?g={{id}}
-- metazoa - http://metazoa.ensembl.org/{{param}}/Gene/Summary?g={{id}}
-- vectorbase - http://www.vectorbase.org/{{param}}/Gene/Summary?db=core;g={{id}}
-- uniprot - http://www.uniprot.org/uniprot/?query={{id}}
+- generic - `{{param}}`
+- amigo - `http://amigo.geneontology.org/cgi-bin/amigo/term_details?term={{id}}`
+- interpro - `http://www.ebi.ac.uk/interpro/entry/{{id}}`
+- ensembl - `http://www.ensembl.org/{{param}}/Gene/Summary?g={{id}}`
+- metazoa - `http://metazoa.ensembl.org/{{param}}/Gene/Summary?g={{id}}`
+- vectorbase - `http://www.vectorbase.org/{{param}}/Gene/Summary?db=core;g={{id}}`
+- uniprot - `http://www.uniprot.org/uniprot/?query={{id}}`
 - taxonomy: 
 - omim
 - ncbi
