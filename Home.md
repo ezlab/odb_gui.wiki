@@ -14,3 +14,4 @@ Data Service Specs -
   - [[Search results request]]
   - [[Group request]]
   - [[Orthologs by organism request]]
+  - [[Sibling groups request]]
