@@ -40,7 +40,34 @@ array of [generic links](#generic-link)
 
 ??? TBD
 
+### Gene architecture
 
+```
+{
+    "protein_length": {
+        "median": number,
+        "stdev": number
+    },
+
+    "exon_counts": {
+        "median": number,
+        "stdev": number
+    },
+}
+
+```
+
+
+### Phyletic profile
+
+```
+{
+    "species_count": number,
+    "present_in": number,
+    "single_copy": number,
+    "multi_copy": number
+}
+```
 
 ### Generic Link
 
@@ -54,18 +81,19 @@ array of [generic links](#generic-link)
     "param": "optional text"
 }
 ```
-`type` is one of the following
-- generic
-- amigo
-- interpro
-- ensembl
-- uniprot
-- taxonomy
+`type` attribute defines how the link URL, title and text are rendered
+- text - no link url, just the text is rendered
+- generic - {{param}}
+- amigo - http://amigo.geneontology.org/cgi-bin/amigo/term_details?term={{id}}
+- interpro - http://www.ebi.ac.uk/interpro/entry/{{id}}
+- ensembl - http://www.ensembl.org/{{param}}/Gene/Summary?g={{id}}
+- metazoa - http://metazoa.ensembl.org/{{param}}/Gene/Summary?g={{id}}
+- vectorbase - http://www.vectorbase.org/{{param}}/Gene/Summary?db=core;g={{id}}
+- uniprot - http://www.uniprot.org/uniprot/?query={{id}}
+- taxonomy: 
 - omim
 - ncbi
-- metazoa
 - jgi
-- vectorbase
 - bogas
 - wfleabase
 - flybase
