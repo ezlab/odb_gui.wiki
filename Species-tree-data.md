@@ -6,25 +6,28 @@ The species tree has two types of nodes - species (leaf) and clade (folder). The
 
 ```
 
-Clade (folder) -
+### Clade (folder) 
 
 ```
 {
     "id": "unique text",
     "name": "text",
-    "example": "optional text",
+    "alias": "optional text",
     "count": number,
     "children": [array of child nodes]
 }
 ```
+`alias` field may have optional 'example' text
 
-Species (leaf)
+
+### Species (leaf)
 
 ```
 {
     "id": "unique text",
-    "latin": "text",
-    "english": "optional text"
+    "name": "text",
+    "alias": "optional text"
 }
 
 ```
+`name` - Latin name, `alias` - English name
