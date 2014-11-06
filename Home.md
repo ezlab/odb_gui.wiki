@@ -12,3 +12,4 @@ Data Service Specs -
   - [[Species tree request]]
   - [[Search results request]]
   - [[Group request]]
+  - [[Orthologs by organism request]]
