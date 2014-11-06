@@ -1,9 +1,7 @@
 The species tree has two types of nodes - species (leaf) and clade (folder). The data is an array of top-level clades -
 
 ```
-
 "data": [clade1, clade2, ...]
-
 ```
 
 ### Clade (folder) 
@@ -28,6 +26,5 @@ The species tree has two types of nodes - species (leaf) and clade (folder). The
     "name": "text",
     "alias": "optional text"
 }
-
 ```
 `name` - Latin name, `alias` - English name
