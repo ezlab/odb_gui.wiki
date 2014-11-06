@@ -14,7 +14,6 @@ Group data is a single record -
     "phyletic_profile": {...},
     "evolutionary_rate": number
 }
-
 ```
 
 ### Functional Category
@@ -54,7 +53,6 @@ array of [[Generic links]]
         "stdev": number
     },
 }
-
 ```
 
 
