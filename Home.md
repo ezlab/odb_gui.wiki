@@ -6,6 +6,7 @@ Data Service Specs -
   - [[Species tree data]]
   - [[Search results data]]
   - [[Group data]]
+  - [[Generic links]]
 * Request params
   - [[Species tree request]]
   - [[Search results request]]
