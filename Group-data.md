@@ -90,7 +90,7 @@ array of [generic links](#generic-link)
 - metazoa - `http://metazoa.ensembl.org/{{param}}/Gene/Summary?g={{id}}`
 - vectorbase - `http://www.vectorbase.org/{{param}}/Gene/Summary?db=core;g={{id}}`
 - uniprot - `http://www.uniprot.org/uniprot/?query={{id}}`
-- taxonomy: 
+- taxonomy - `http://uniprot.org/taxonomy/?query={{param}}&sort=score`
 - omim
 - ncbi
 - jgi
