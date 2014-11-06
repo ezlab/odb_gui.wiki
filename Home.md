@@ -7,3 +7,4 @@ Data Service Specs -
   - [[Search results data]]
 * Request params
   - [[Species tree request]]
+  - [[Search results request]]
