@@ -32,14 +32,41 @@ Array of optional sections (Biological Process, Cellular Component, Molecular Fu
 }
 ```
 
+### InterPro domains
+
+array of [generic links](#generic-link)
+
+### Phenotype data
+
+??? TBD
+
+
+
 ### Generic Link
 
 ``` 
 {
-    "count": optional number,
     "id": "text",
+    "name": "optional text",
+    "description": "optional text",
+    "count": optional number,
     "type": "text",
-    "param": "optional text",
-    "description": "optional text"    
+    "param": "optional text"
 }
 ```
+`type` is one of the following
+- generic
+- amigo
+- interpro
+- ensembl
+- uniprot
+- taxonomy
+- omim
+- ncbi
+- metazoa
+- jgi
+- vectorbase
+- bogas
+- wfleabase
+- flybase
+etc.
