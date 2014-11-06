@@ -23,7 +23,7 @@ Group data is a single record -
 
 ### Gene Onthologies
 
-Array of optional sections (Biological Process, Cellular Component, Molecular Function). Each section is a name and an array of generic links:
+Array of optional sections (Biological Process, Cellular Component, Molecular Function). Each section is a name and an array of [generic links](#generic-link):
 
 ```
 {
