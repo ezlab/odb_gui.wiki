@@ -1,4 +1,4 @@
-The species tree request returns [species tree data](https://github.com/ezlab/odb_gui/wiki/Species-tree-data) using standard [results envelope](https://github.com/ezlab/odb_gui/wiki/Results-envelope).
+The species tree request returns [[Species tree data]] using standard [[Results envelope]].
 
 Service URL: `/data/tree`
 
