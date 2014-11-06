@@ -2,6 +2,8 @@ The species tree request returns [[Species tree data]] using standard [[Results 
 
 Service URL: `/data/tree`
 
+Method: GET
+
 Parameters (initial implementation):
 - none
 
