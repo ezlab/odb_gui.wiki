@@ -1,7 +1,8 @@
-[Original Spec](https://github.com/ezlab/odb_gui/wiki/Original-Spec)
+[[Original Spec|Original-Spec]]
 
 Data Service Specs -
 * Data formats
-  - [Results Envelope](https://github.com/ezlab/odb_gui/wiki/Results-envelope)
-  - [Species tree](https://github.com/ezlab/odb_gui/wiki/Species-tree-data)
+  - [[Results Envelope|Results-envelope]]
+  - [[Species tree|Species-tree-data]]
 * Request params
+  - [[Species tree|Species-tree-request]]
