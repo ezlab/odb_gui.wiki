@@ -27,3 +27,5 @@ Generic link structure is shared by multiple data types:
 - wfleabase
 - flybase
 etc.
+
+[[Alternative link format]]
