@@ -17,7 +17,7 @@ Single record -
     "phenotypes": link,
     "aas": "text",
     "exons": "text",
-    "interpro": link
+    "interpro": [array of links]
 }
 ```
 see [[Generic links]] for the link data type
