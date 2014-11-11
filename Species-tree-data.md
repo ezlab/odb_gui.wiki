@@ -15,12 +15,13 @@ ordering: as it comes from server
     "id": "unique text",
     "name": "text",
     "alias": "optional text", 
-    "examples": [array of leaf "ids"],
+    "examples": "optional text",
     "count": number,
     "children": [array of child nodes/leafs]
 }
 ```
 "count" refers to count of all leafs under the node
+search by "id", "name", "alias"
 
 ### Species (leaf)
 
