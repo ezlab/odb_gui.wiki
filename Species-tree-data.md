@@ -4,9 +4,8 @@ Each node, including the top one, can have a _mix of nodes and leafs_ as childre
 
 ```
 "data": [clade1, clade2, …, leaf1, leaf2, ..]
-
-ordering: as it comes from server
 ```
+ordering: as it comes from server
 
 ### Clade (folder) 
 
