@@ -8,7 +8,7 @@ Each record -
 
 ```
 {
-    "id": "text",
+    "public_id": "text",
     "interpro": [link1, link2, ...]   
 }
 ```
