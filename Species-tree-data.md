@@ -21,6 +21,7 @@ ordering: as it comes from server
 }
 ```
 "count" refers to count of all leafs under the node
+
 search by "id", "name", "alias"
 
 ### Species (leaf)
