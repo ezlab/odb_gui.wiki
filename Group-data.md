@@ -6,10 +6,12 @@ Group data is a single record -
     "name": "optional text",
     "gene_count": number,
     "species_count": number,
-    "functional_category": {...},
-    "gene_onthologies": [...],
-    "interpro_domains": [...],
-    "phenotype_data": {...},
+    "functional_category": [link1, link2, ...],
+    "biological_process": [link1, link2, ...],
+    "cellular_component": [link1, link2, ...],
+    "molecular_function": [link1, link2, ...],
+    "interpro_domains": [link1, link2, ...],
+    "phenotype_data": [link1, link2, ...],
     "gene_architecture": {...},
     "phyletic_profile": {...},
     "evolutionary_rate": number
@@ -18,18 +20,19 @@ Group data is a single record -
 
 ### Functional Category
 
-??? TBD
+array of [[Generic links]]  ???
 
-### Gene Onthologies
+### Biological Process
 
-Array of optional sections (Biological Process, Cellular Component, Molecular Function). Each section is a name and an array of [[Generic links]]:
+array of [[Generic links]]
 
-```
-{
-    "name": "text",
-    "items": [link1, link2, ...]
-}
-```
+### Cellular Component
+
+array of [[Generic links]]
+
+### Molecular Function
+
+array of [[Generic links]]
 
 ### InterPro domains
 
@@ -37,7 +40,7 @@ array of [[Generic links]]
 
 ### Phenotype data
 
-??? TBD
+array of [[Generic links]]  ???
 
 ### Gene architecture
 
