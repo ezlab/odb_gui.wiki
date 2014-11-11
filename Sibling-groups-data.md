@@ -9,7 +9,7 @@ Each record -
 ```
 {
     "id": "text",
-    "interpro": "text"   
+    "interpro": [link1, link2, ...]   
 }
 ```
 
