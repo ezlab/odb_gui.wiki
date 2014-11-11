@@ -3,6 +3,7 @@ Group data is a single record -
 ```
 {
     "id": "text",
+    "public_id": "text",
     "name": "optional text",
     "gene_count": number,
     "species_count": number,
