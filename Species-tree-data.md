@@ -1,7 +1,11 @@
 The species tree has two types of nodes - species (leaf) and clade (folder). The data is an array of top-level clades -
 
+Each node, including the top one, can have a _mix of nodes and leafs_ as children.
+
 ```
-"data": [clade1, clade2, ...]
+"data": [clade1, clade2, …, leaf1, leaf2, ..]
+
+ordering: as it comes from server
 ```
 
 ### Clade (folder) 
@@ -10,13 +14,13 @@ The species tree has two types of nodes - species (leaf) and clade (folder). The
 {
     "id": "unique text",
     "name": "text",
-    "alias": "optional text",
+    "alias": "optional text", 
+    "examples": [array of leaf "ids"],
     "count": number,
-    "children": [array of child nodes]
+    "children": [array of child nodes/leafs]
 }
 ```
-`alias` field may have optional 'example' text
-
+"count" refers to count of all leafs under the node
 
 ### Species (leaf)
 
