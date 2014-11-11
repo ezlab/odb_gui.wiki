@@ -9,7 +9,14 @@ Single record -
 ```
 {
     "organism": link,
-    "copy": number,
+    "genes": [gene1, gene2, ...]
+}
+```
+
+### Gene
+
+```
+{
     "gene_id": link,
     "uniprot": link,
     "description": "text",
@@ -17,7 +24,9 @@ Single record -
     "phenotypes": link,
     "aas": "text",
     "exons": "text",
-    "interpro": [array of links]
+    "interpro": [link1, link2, ...]
 }
 ```
+
+
 see [[Generic links]] for the link data type
