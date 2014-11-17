@@ -6,3 +6,4 @@ Method: GET
 
 Parameters:
 - `id` - group id
+- `level` - clade id
