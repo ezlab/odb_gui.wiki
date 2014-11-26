@@ -6,7 +6,6 @@ Method: GET
 
 Parameters:
 - `id` - group id
-- `level` - clade id
 - `species` - comma-separated species/clade ids
 
 `species` field can be omitted to request the full list
