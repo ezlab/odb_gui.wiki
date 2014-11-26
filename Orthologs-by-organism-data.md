@@ -22,8 +22,8 @@ Single record -
     "description": "text",
     "synonyms": link,
     "phenotypes": link,
-    "aas": "text",
-    "exons": "text",
+    "aas": number,
+    "exons": number,
     "interpro": [link1, link2, ...]
 }
 ```
