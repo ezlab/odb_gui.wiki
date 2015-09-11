@@ -6,6 +6,6 @@ Route URL: `/stormpath`
 
 Method: `GET`
 
-Parameters: handled by stormpath API function
+Parameters: handled by stormpath
 
 This route retrieves account id (href) and status via call to `handle_id_site_callback` and stores account href in the secure session cookie for [[Cookie-based authentication]].
