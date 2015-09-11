@@ -7,7 +7,7 @@ Specs for the local routes -
 - [[Login]]
 - [[Logout]]
 - [[Register]]
-- [[Stormpath Callback]]
+- [[Stormpath callback]]
 
 Authentication
 
@@ -15,5 +15,5 @@ Authentication
 
 API services
 
-- [[User Request]]
+- [[User request]]
 
