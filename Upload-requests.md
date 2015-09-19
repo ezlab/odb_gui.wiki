@@ -1,0 +1,1 @@
+The flow.js library communicates with the server via GET and POST requests to the `upload` route. The request specs are available in the [flow.js documentation](https://github.com/flowjs/flow.js#how-do-i-set-it-up-with-my-server)
