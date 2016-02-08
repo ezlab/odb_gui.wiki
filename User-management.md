@@ -16,4 +16,5 @@ Authentication
 API services
 
 - [[User request]]
+- [[User update]]
 
