@@ -19,6 +19,8 @@ The "species_statistics" record contains
    "genes_count"      : int    nr of genes
    "in_clusters_count": int
 ```
+
+
 ```
 
 ### Gene
