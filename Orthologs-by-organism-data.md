@@ -10,7 +10,13 @@ Single record -
 {
     "organism": link,
     "genes": [gene1, gene2, ...]
+    "species_statistics": {
+         mapping_type: chr,
+         genes_count: int,
+         in_clusters_count: int
+    }
 }
+
 ```
 
 ### Gene
