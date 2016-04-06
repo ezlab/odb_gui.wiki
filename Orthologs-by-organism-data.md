@@ -12,8 +12,10 @@ Single record -
     "genes": [gene1, gene2, ...]
     "species_statistics": { ... }
 }
+```
 
 The "species_statistics" record contains
+
 ```
    "mapping_type"     : char   "M" => mapped, "C" => clustered, "U" => user mapped
    "genes_count"      : int    nr of genes
