@@ -24,7 +24,6 @@ The "species_statistics" record contains
 
 
 ```
-
 ### Gene
 
 ```
