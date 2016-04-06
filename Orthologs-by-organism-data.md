@@ -22,8 +22,6 @@ The "species_statistics" record contains
    "in_clusters_count": int
 ```
 
-
-```
 ### Gene
 
 ```
