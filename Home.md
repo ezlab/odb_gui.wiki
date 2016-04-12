@@ -7,6 +7,7 @@ Data Service Specs -
   - [[Search results data]]
   - [[Group data]]
   - [[Orthologs by organism data]]
+  - [[Detailed gene data]]
   - [[Sibling groups data]]
   - [[Generic links]]
 * Request params
@@ -14,6 +15,7 @@ Data Service Specs -
   - [[Search results request]]
   - [[Group request]]
   - [[Orthologs by organism request]]
+  - [[Detailed gene data request]]
   - [[Sibling groups request]]
 
 
