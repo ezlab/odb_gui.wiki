@@ -5,4 +5,4 @@ Service URL: `/ogdetails`
 Method: GET
 
 Parameters:
-- `gene` - gene id
+- `id` - gene id
