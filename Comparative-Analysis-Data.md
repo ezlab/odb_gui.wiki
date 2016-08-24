@@ -31,3 +31,5 @@ The fractions names are provided in a legend element -
     fn: text
 }
 ```
+
+The fraction values are aggregate, i.e. the last fraction gives total number of genes, not the difference with the previous one.
