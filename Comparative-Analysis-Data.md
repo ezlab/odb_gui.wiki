@@ -12,7 +12,7 @@ Each species record has a name attribute and an array of fraction values
 
 ```
 {
-    name: text, // Species name to be used as chart label
+    name: text, 
     fractions: [number, number ...]
 }
 ```
