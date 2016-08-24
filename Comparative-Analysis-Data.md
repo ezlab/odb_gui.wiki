@@ -5,31 +5,24 @@ The data request returns standard [[Results envelope]] with two elements -
 
 ```
 data: [species1, species2, species3, ...],
-legend: {...}
+legend: [...]
 ```
 
-Each species record has a name attribute and variable number of fraction attributes
+Each species record has a name attribute and an array of fraction values
 
 ```
 {
     name: text, // Species name to be used as chart label
-    f0: number,
-    f1: number,
-    f2: number,
-    ...
-    fn: number
-}
-```
-
-The fractions names are provided in a legend element -
-
-```
-{
-    f0: text,
-    f1: text,
-    ...
-    fn: text
+    fractions: [number, number ...]
 }
 ```
 
 The fraction values are aggregate, i.e. the last fraction gives total number of genes, not the difference with the previous one.
+
+
+The fractions names are provided in a legend array (in the same order as fraction values) -
+
+```
+[text, text ...]
+```
+
