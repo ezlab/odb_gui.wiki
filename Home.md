@@ -22,3 +22,5 @@ Data Service Specs -
 [[User management]]
 
 [[Files management]]
+
+[[Comparative Analysis]]
