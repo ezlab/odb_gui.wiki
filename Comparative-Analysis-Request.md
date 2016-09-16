@@ -5,6 +5,9 @@ Service URL: `/compare`
 Method: GET
 
 Parameters:
-- `levels` - comma-separated list of clade IDs
+- `level` - top calculation level
 - `species` - comma-separated list of species IDs
+- `level1`, `level2`, `level3' - additional calculation levels (optional)
+- `species1`, `species2`, `species3' - corresponding species lists (optional)
+
 
