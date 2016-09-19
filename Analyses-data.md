@@ -4,7 +4,7 @@ Analysis record -
 ```
 {
    "id": text,      // analysis ID
-   "filename": text,
+   "file": text,
    "species" : text,
    "placeAt": text,
    "mapTo": text,   
