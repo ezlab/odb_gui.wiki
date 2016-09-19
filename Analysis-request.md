@@ -1,6 +1,6 @@
 The analysis request allows to delete analysis data.
 
-Service URL: `/file`
+Service URL: `/analysis`
 
 Method: POST
 
