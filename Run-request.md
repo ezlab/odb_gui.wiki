@@ -6,4 +6,7 @@ Method: POST
 
 Parameters:
 - `file` - file name
-- `level` - tree level 
+- `species` - species name
+- `placeAt`
+- `mapTo`
+
