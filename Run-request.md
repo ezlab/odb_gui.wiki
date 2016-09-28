@@ -6,7 +6,8 @@ Method: POST
 
 Parameters:
 - `file` - file name
-- `species` - species name
-- `placeAt`
-- `mapTo`
+- `name` - species name
+- `placeAt` - clade id
+- `mapTo` - clade id
+- `species` - species id list (comma-separated)
 
