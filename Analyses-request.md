@@ -4,5 +4,7 @@ Service URL: `analyses`
 
 Method: GET
 
-Parameters: none
+Parameters:
+- `anatype` - analysis type ('map' or 'busco')
+
 
